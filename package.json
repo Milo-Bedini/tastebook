@@ -39,7 +39,7 @@
     "@biomejs/biome": "2.6.8",
     "concurrently": "10.0.7",
     "husky": "^9.1.7",
-    "lint-staged": "^17.6.1",
+    "lint-staged": "^17.6.2",
     "typescript": "7.0.2"
   }
 }
